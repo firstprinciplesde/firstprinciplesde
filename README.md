@@ -4,7 +4,7 @@
 
 I've spent 5+ years building data systems across industries: platforms from scratch, millions of rows, six figures saved in costs. I care about strong foundations (CI/CD, infrastructure as code, monitoring, data quality) and real scale, with cookbooks and reusable AI skills and plugins that teams actually use.
 
-Outside work I teach on [First Principles Data Engineering](https://www.youtube.com/@FirstPrinciplesDE). Curious, right-sizing, always building.
+Outside work I share what I learn on [First Principles Data Engineering](https://www.youtube.com/@FirstPrinciplesDE). Curious, right-sizing, always building.
 
 ## Projects
 
