@@ -6,6 +6,10 @@ I've spent 5+ years building data systems across industries: platforms from scra
 
 Outside work I teach on [First Principles Data Engineering](https://www.youtube.com/@FirstPrinciplesDE). Curious, right-sizing, always building.
 
+## Projects
+
+Coming soon: Databricks utilities and reusable AI skills.
+
 ## Videos (13)
 
 <p align="center">
@@ -40,10 +44,6 @@ Outside work I teach on [First Principles Data Engineering](https://www.youtube.
 | Is Data Engineering a GOOD Career? Pay + Impact | Pay, impact, what the job is | [YouTube](https://youtu.be/TDaCueJKznQ) |  |
 
 </details>
-
-## Projects
-
-Coming soon: Databricks utilities and reusable AI skills.
 
 ## What I use
 
