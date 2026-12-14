@@ -6,10 +6,10 @@ I've spent 5+ years building data systems across industries: platforms from scra
 
 Outside work I teach on [First Principles Data Engineering](https://www.youtube.com/@FirstPrinciplesDE). Curious, right-sizing, always building.
 
-## Videos
+## Videos (13)
 
 <p align="center">
-  <img src="assets/videos.gif" alt="Map of my 13 videos: Mistakes 3, Databricks 3, Career 4, AWS 2, Python 1" width="100%">
+  <img src="assets/videos.png" alt="What my 13 videos cover: Foundations, Databricks Platform, Pipelines, SQL & Warehousing, AWS, Career" width="100%">
 </p>
 
 **Latest three.** Watch on [YouTube](https://www.youtube.com/@FirstPrinciplesDE), then follow along with the code on GitHub.
