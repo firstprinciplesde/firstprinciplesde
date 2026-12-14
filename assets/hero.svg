@@ -1,64 +1,11 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 300" width="900" height="300" role="img" aria-label="Yash Joshi, data engineer. An animated data pipeline: source, ingest, transform, serve.">
-  <rect width="900" height="300" rx="14" fill="#0b0b0c"/>
-  <g stroke="#ffffff" stroke-opacity="0.04">
-    <path d="M0 60H900M0 120H900M0 180H900M0 240H900"/>
-    <path d="M150 0V300M300 0V300M450 0V300M600 0V300M750 0V300"/>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 280" width="900" height="280" role="img" aria-label="Yash Joshi, data engineer. The First Principles Data Engineering ring mark, animated.">
+  <rect width="900" height="280" rx="14" fill="#0b0b0c"/>
+  <g transform="translate(190,140) scale(0.62)"><circle cx="0" cy="0" r="120" fill="none" stroke-width="32" stroke-dasharray="68.25 685.73" transform="rotate(-83.793)" stroke="#FF3621"><animate attributeName="opacity" values="1;0.35;1;0.35;1;1" keyTimes="0;0.02;0.12;0.38;0.50;1" dur="7s" repeatCount="indefinite"/></circle><circle cx="0" cy="0" r="120" fill="none" stroke-width="32" stroke-dasharray="68.25 685.73" transform="rotate(-38.793)" stroke="#E7E5E4"><animate attributeName="stroke" values="#E7E5E4;#FF3621;#E7E5E4;#FF3621;#E7E5E4;#E7E5E4" keyTimes="0;0.065;0.105;0.245;0.285;1" dur="7s" repeatCount="indefinite"/></circle><circle cx="0" cy="0" r="120" fill="none" stroke-width="32" stroke-dasharray="68.25 685.73" transform="rotate(6.207)" stroke="#E7E5E4"><animate attributeName="stroke" values="#E7E5E4;#FF3621;#E7E5E4;#FF3621;#E7E5E4;#E7E5E4" keyTimes="0;0.11;0.15;0.29;0.33;1" dur="7s" repeatCount="indefinite"/></circle><circle cx="0" cy="0" r="120" fill="none" stroke-width="32" stroke-dasharray="68.25 685.73" transform="rotate(51.207)" stroke="#E7E5E4"><animate attributeName="stroke" values="#E7E5E4;#FF3621;#E7E5E4;#FF3621;#E7E5E4;#E7E5E4" keyTimes="0;0.155;0.195;0.335;0.375;1" dur="7s" repeatCount="indefinite"/></circle><circle cx="0" cy="0" r="120" fill="none" stroke-width="32" stroke-dasharray="68.25 685.73" transform="rotate(96.207)" stroke="#E7E5E4"><animate attributeName="stroke" values="#E7E5E4;#FF3621;#E7E5E4;#FF3621;#E7E5E4;#E7E5E4" keyTimes="0;0.2;0.24;0.38;0.42;1" dur="7s" repeatCount="indefinite"/></circle><circle cx="0" cy="0" r="120" fill="none" stroke-width="32" stroke-dasharray="68.25 685.73" transform="rotate(141.207)" stroke="#E7E5E4"><animate attributeName="stroke" values="#E7E5E4;#FF3621;#E7E5E4;#FF3621;#E7E5E4;#E7E5E4" keyTimes="0;0.245;0.285;0.425;0.465;1" dur="7s" repeatCount="indefinite"/></circle><circle cx="0" cy="0" r="120" fill="none" stroke-width="32" stroke-dasharray="68.25 685.73" transform="rotate(186.207)" stroke="#E7E5E4"><animate attributeName="stroke" values="#E7E5E4;#FF3621;#E7E5E4;#FF3621;#E7E5E4;#E7E5E4" keyTimes="0;0.29;0.33;0.47;0.51;1" dur="7s" repeatCount="indefinite"/></circle><circle cx="0" cy="0" r="120" fill="none" stroke-width="32" stroke-dasharray="68.25 685.73" transform="rotate(231.207)" stroke="#E7E5E4"><animate attributeName="stroke" values="#E7E5E4;#FF3621;#E7E5E4;#FF3621;#E7E5E4;#E7E5E4" keyTimes="0;0.335;0.375;0.515;0.555;1" dur="7s" repeatCount="indefinite"/></circle></g>
+  <g font-family="Georgia, 'Times New Roman', serif" fill="#F5F5F4">
+    <text x="380" y="125" font-size="52" font-weight="700" opacity="0">Yash Joshi<animate attributeName="opacity" values="0;1" dur="0.8s" begin="0.2s" fill="freeze"/></text>
   </g>
-
-  <text x="48" y="82" font-family="Georgia, 'Times New Roman', serif" font-size="46" font-weight="700" fill="#f5f5f4" opacity="0">Yash Joshi
-    <animate attributeName="opacity" from="0" to="1" dur="0.9s" begin="0.1s" fill="freeze"/>
-  </text>
-  <text x="48" y="118" font-family="-apple-system, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="19" fill="#a8a29e" opacity="0">Data engineer. I make data engineering videos on YouTube.
-    <animate attributeName="opacity" from="0" to="1" dur="0.9s" begin="0.5s" fill="freeze"/>
-  </text>
-
-  <!-- pipeline -->
-  <g transform="translate(0,60)">
-    <path id="p" d="M110 130H290M350 130H530M590 130H770" stroke="#44403c" stroke-width="2" fill="none"/>
-    <path id="rail" d="M110 130H770" fill="none" stroke="none"/>
-
-    <g font-family="-apple-system, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="15" text-anchor="middle" fill="#e7e5e4">
-      <g>
-        <rect x="50" y="102" width="120" height="56" rx="10" fill="#161412" stroke="#57534e"/>
-        <text x="110" y="136">Source</text>
-      </g>
-      <g>
-        <rect x="290" y="102" width="120" height="56" rx="10" fill="#161412" stroke="#57534e"/>
-        <text x="350" y="136">Ingest</text>
-      </g>
-      <g>
-        <rect x="530" y="102" width="120" height="56" rx="10" fill="#161412" stroke="#57534e"/>
-        <text x="590" y="136">Transform</text>
-      </g>
-      <g>
-        <rect x="710" y="102" width="120" height="56" rx="10" fill="#161412" stroke="#57534e"/>
-        <text x="770" y="136">Serve</text>
-      </g>
-      <!-- node glow as data passes -->
-      <rect x="290" y="102" width="120" height="56" rx="10" fill="none" stroke="#ff5a1f" stroke-width="2" opacity="0">
-        <animate attributeName="opacity" values="0;0;1;0;0" keyTimes="0;0.25;0.33;0.45;1" dur="4s" repeatCount="indefinite"/>
-      </rect>
-      <rect x="530" y="102" width="120" height="56" rx="10" fill="none" stroke="#ff5a1f" stroke-width="2" opacity="0">
-        <animate attributeName="opacity" values="0;0;1;0;0" keyTimes="0;0.55;0.63;0.75;1" dur="4s" repeatCount="indefinite"/>
-      </rect>
-      <rect x="710" y="102" width="120" height="56" rx="10" fill="none" stroke="#ff5a1f" stroke-width="2" opacity="0">
-        <animate attributeName="opacity" values="0;0;1;0;0" keyTimes="0;0.8;0.9;0.98;1" dur="4s" repeatCount="indefinite"/>
-      </rect>
-    </g>
-
-    <!-- records flowing along the rail, staggered -->
-    <g fill="#ff5a1f">
-      <rect x="-5" y="-5" width="10" height="10" rx="2">
-        <animateMotion dur="4s" repeatCount="indefinite" begin="0s"><mpath href="#rail"/></animateMotion>
-      </rect>
-      <rect x="-5" y="-5" width="10" height="10" rx="2" fill="#ff8a5c">
-        <animateMotion dur="4s" repeatCount="indefinite" begin="-1.3s"><mpath href="#rail"/></animateMotion>
-      </rect>
-      <rect x="-5" y="-5" width="10" height="10" rx="2" fill="#ffb592">
-        <animateMotion dur="4s" repeatCount="indefinite" begin="-2.6s"><mpath href="#rail"/></animateMotion>
-      </rect>
-    </g>
+  <g font-family="-apple-system, 'Segoe UI', Helvetica, Arial, sans-serif">
+    <text x="382" y="165" font-size="20" fill="#A8A29E" opacity="0">Data engineer<animate attributeName="opacity" values="0;1" dur="0.8s" begin="0.6s" fill="freeze"/></text>
+    <text x="382" y="198" font-size="16" fill="#FF3621" opacity="0">First Principles Data Engineering<animate attributeName="opacity" values="0;1" dur="0.8s" begin="1s" fill="freeze"/></text>
   </g>
-
-  <text x="48" y="276" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="13" fill="#78716c">First Principles Data Engineering</text>
 </svg>
