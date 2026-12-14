@@ -1,5 +1,5 @@
 <p align="center">
-  <img src="assets/hero-ring.svg" alt="Yash Joshi, data engineer" width="100%">
+  <img src="assets/hero-board.svg" alt="Yash Joshi, data engineer" width="100%">
 </p>
 
 I've spent 5+ years building data systems across industries: platforms from scratch, millions of rows, six figures saved in costs. I care about strong foundations (CI/CD, infrastructure as code, monitoring, data quality) and real scale, with cookbooks and reusable AI skills and plugins that teams actually use.
@@ -11,7 +11,7 @@ Outside work I teach on [First Principles Data Engineering](https://www.youtube.
 ## Projects
 
 <p align="center">
-  <img src="assets/projects.svg" alt="Repos: databricks-cost-tracking, etl-benchmarks, sql-anti-patterns, pyspark-anti-patterns, data-contracts-on-databricks-demo" width="100%">
+  <img src="assets/projects-board.svg" alt="Repos: databricks-cost-tracking, etl-benchmarks, sql-anti-patterns, pyspark-anti-patterns, data-contracts-on-databricks-demo" width="100%">
 </p>
 
 [cost-tracking](https://github.com/firstprinciplesde/databricks-cost-tracking) · [etl-benchmarks](https://github.com/firstprinciplesde/etl-benchmarks) · [sql-anti-patterns](https://github.com/firstprinciplesde/sql-anti-patterns) · [pyspark-anti-patterns](https://github.com/firstprinciplesde/pyspark-anti-patterns) · [data-contracts](https://github.com/firstprinciplesde/data-contracts-on-databricks-demo)
