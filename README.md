@@ -1,5 +1,5 @@
 <p align="center">
-  <img src="assets/hero.svg" alt="Yash Joshi, data engineer" width="100%">
+  <img src="assets/hero-ring.svg" alt="Yash Joshi, data engineer" width="100%">
 </p>
 
 I've spent 5+ years building data systems across industries: platforms from scratch, millions of rows, six figures saved in costs.
