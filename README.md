@@ -1,5 +1,5 @@
 <p align="center">
-  <img src="assets/hero-board.svg" alt="Yash Joshi, data engineer" width="100%">
+  <img src="assets/hero.png" alt="Yash Joshi, data engineer" width="100%">
 </p>
 
 I've spent 5+ years building data systems across industries: platforms from scratch, millions of rows, six figures saved in costs. I care about strong foundations (CI/CD, infrastructure as code, monitoring, data quality) and real scale, with cookbooks and reusable AI skills and plugins that teams actually use.
@@ -8,13 +8,17 @@ Outside work I teach on [First Principles Data Engineering](https://www.youtube.
 
 **Latest video:** [SQL Best Practices: 9 Mistakes to Avoid](https://youtu.be/YK2ysIpYIyc). `SELECT *` on 40 columns reads 68 MB, three columns read 0.5 MB. [Code](https://github.com/firstprinciplesde/sql-anti-patterns)
 
-## Projects
+## Videos
 
 <p align="center">
-  <img src="assets/projects-board.svg" alt="Repos: databricks-cost-tracking, etl-benchmarks, sql-anti-patterns, pyspark-anti-patterns, data-contracts-on-databricks-demo" width="100%">
+  <img src="assets/videos.gif" alt="Mind map of my videos: cost, mistakes and governance" width="100%">
 </p>
 
-[cost-tracking](https://github.com/firstprinciplesde/databricks-cost-tracking) · [etl-benchmarks](https://github.com/firstprinciplesde/etl-benchmarks) · [sql-anti-patterns](https://github.com/firstprinciplesde/sql-anti-patterns) · [pyspark-anti-patterns](https://github.com/firstprinciplesde/pyspark-anti-patterns) · [data-contracts](https://github.com/firstprinciplesde/data-contracts-on-databricks-demo)
+Each video has its own repo with the code: [cost-tracking](https://github.com/firstprinciplesde/databricks-cost-tracking) · [etl-benchmarks](https://github.com/firstprinciplesde/etl-benchmarks) · [sql-anti-patterns](https://github.com/firstprinciplesde/sql-anti-patterns) · [pyspark-anti-patterns](https://github.com/firstprinciplesde/pyspark-anti-patterns) · [data-contracts](https://github.com/firstprinciplesde/data-contracts-on-databricks-demo)
+
+## Projects
+
+Coming soon: Databricks utilities and reusable AI skills.
 
 ## What I use
 
